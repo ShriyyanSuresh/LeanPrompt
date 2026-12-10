@@ -1,0 +1,34 @@
+{
+  "name": "leanprompt",
+  "version": "0.4.0",
+  "description": "Chrome extension that cuts LLM token usage on ChatGPT, Claude and Gemini, with a measured answer-quality evaluation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node build.mjs",
+    "bench": "node test/bench.mjs",
+    "eval": "node eval/run.mjs",
+    "eval:offline": "node eval/run.mjs --offline",
+    "e2e": "python3 test/e2e.py",
+    "eval:handoff": "node eval/handoff.mjs",
+    "eval:handoff:offline": "node eval/handoff.mjs --offline",
+    "package": "node build.mjs && node scripts/package.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prosemirror-commands": "^1.7.2",
+    "prosemirror-history": "^1.5.3",
+    "prosemirror-keymap": "^1.2.3",
+    "prosemirror-model": "^1.25.13",
+    "prosemirror-schema-basic": "^1.2.5",
+    "prosemirror-state": "^1.4.4",
+    "prosemirror-view": "^1.44.2"
+  },
+  "dependencies": {
+    "gpt-tokenizer": "^4.1.2"
+  },
+  "type": "module"
+}
