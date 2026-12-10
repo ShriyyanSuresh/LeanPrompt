@@ -177,6 +177,20 @@ with sync_playwright() as p:
     page.wait_for_timeout(300)
     page.locator("#leanprompt-root .cancel").click()
     check(pm_text(page) == VERBOSE, "Cancel leaves the prompt unchanged")
+    # the preview remembers the last level; if that level saves nothing here, open on one that does
+    page.locator("#leanprompt-root .trim").click()
+    page.wait_for_timeout(300)
+    page.locator('#leanprompt-root .levels button[data-level="lossless"]').click()
+    page.wait_for_timeout(300)
+    page.locator("#leanprompt-root .cancel").click()
+    page.locator("#leanprompt-root .trim").click()
+    page.wait_for_timeout(400)
+    opened = page.locator("#leanprompt-root .levels button.on").get_attribute("data-level")
+    print("   reopened on:", opened)
+    check(opened == "aggressive", "preview opens on a level that saves tokens, not a remembered one that saves nothing")
+    page.locator('#leanprompt-root .levels button[data-level="aggressive"]').click()
+    page.wait_for_timeout(200)
+    page.locator("#leanprompt-root .cancel").click()
 
     # --- popup stats ---
     pop = ctx.new_page()

@@ -94,3 +94,15 @@ test("idempotent", () => {
   const once = clean(src, "aggressive").text;
   assert.equal(clean(once, "aggressive").text, once);
 });
+
+test("aggressive drops pleasantries and keeps the request readable", () => {
+  const src = "Hi! I hope you're doing well. Could you please help me understand, in simple terms, what the difference between a process and a thread is? I would really appreciate it if you could also give me a short example. Thank you so much in advance!";
+  const { text } = clean(src, "aggressive");
+  assert.equal(text, "Explain, in simple terms, what the difference between a process and a thread is? Also give me a short example.");
+  assert.equal(clean(text, "aggressive").text, text, "idempotent");
+});
+
+test("aggressive leaves greetings inside a sentence and words like 'hint' alone", () => {
+  assert.equal(clean("Say hi to the team and give me a hint.", "aggressive").text, "Say hi to the team and give me a hint.");
+  assert.equal(clean("Hello world program in C", "aggressive").text, "Hello world program in C");
+});

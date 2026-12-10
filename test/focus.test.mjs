@@ -66,3 +66,12 @@ test("splitQuestion falls back to lines when blank lines were dropped", () => {
   assert.match(r.text, /Leave policy/);
   assert.ok(!/Code of conduct/.test(r.text));
 });
+
+test("splitQuestion finds a question typed on the line right under a paste", () => {
+  // Rich editors (ChatGPT's ProseMirror) join the pasted block and the typed question with one newline.
+  const draft = "## Leave\nYou get 24 days; 10 carry over.\n\n## Travel\nBook through the portal.\nHow many leave days carry over?";
+  const { question, context, questionFirst } = splitQuestion(draft);
+  assert.equal(question, "How many leave days carry over?");
+  assert.ok(!context.includes("How many"));
+  assert.equal(questionFirst, false);
+});
