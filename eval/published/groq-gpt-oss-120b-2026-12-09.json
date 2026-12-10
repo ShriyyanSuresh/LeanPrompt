@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "log-0",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3053,
+  "retained": true,
+  "answer": "The failed order was **order = 6512**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-0",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2531,
+  "retained": true,
+  "answer": "The failed order was **6512**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-0",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2531,
+  "retained": true,
+  "answer": "The failed order was **6512**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-0",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2522,
+  "retained": true,
+  "answer": "The failed order was **6512**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-0",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1043,
+  "retained": true,
+  "answer": "The failed order was **6512**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-1",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3079,
+  "retained": true,
+  "answer": "The failed order was **order = 8953**, and the error type was a **ConnectionTimeout**.",
+  "correct": true
+ },
+ {
+  "id": "log-1",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2533,
+  "retained": true,
+  "answer": "The failed order was **order = 8953**, and the error type was a **ConnectionTimeout**.",
+  "correct": true
+ },
+ {
+  "id": "log-1",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2533,
+  "retained": true,
+  "answer": "The failed order was **order = 8953**, and the error type was a **ConnectionTimeout**.",
+  "correct": true
+ },
+ {
+  "id": "log-1",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2524,
+  "retained": true,
+  "answer": "The failed order was **order = 8953**, and the error type was **ConnectionTimeout**.",
+  "correct": true
+ },
+ {
+  "id": "log-1",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1046,
+  "retained": true,
+  "answer": "The failed order was **order = 8953**, and the error type was **ConnectionTimeout**.",
+  "correct": true
+ },
+ {
+  "id": "log-2",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3075,
+  "retained": true,
+  "answer": "The failed order was **5344**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-2",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2529,
+  "retained": true,
+  "answer": "The failed order was **5344**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-2",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2529,
+  "retained": true,
+  "answer": "The failed order was **5344**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-2",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2520,
+  "retained": true,
+  "answer": "The failed order was **5344**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-2",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1048,
+  "retained": true,
+  "answer": "The failed order was **5344**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-3",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3052,
+  "retained": true,
+  "answer": "Order 4084 failed with a **KeyError**.",
+  "correct": true
+ },
+ {
+  "id": "log-3",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2530,
+  "retained": true,
+  "answer": "The failed order was **order = 4084**, and the error type was a **KeyError**.",
+  "correct": true
+ },
+ {
+  "id": "log-3",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2530,
+  "retained": true,
+  "answer": "The failed order was **4084**, and the error type was a **KeyError**.",
+  "correct": true
+ },
+ {
+  "id": "log-3",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2521,
+  "retained": true,
+  "answer": "The failed order was **order = 4084**, and the error type was a **KeyError**.",
+  "correct": true
+ },
+ {
+  "id": "log-3",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1039,
+  "retained": true,
+  "answer": "The failed order was **4084**, and the error type was a **KeyError**.",
+  "correct": true
+ },
+ {
+  "id": "log-4",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3046,
+  "retained": true,
+  "answer": "The failed order was **order = 2185**, and the error type was **OutOfMemoryError**.",
+  "correct": true
+ },
+ {
+  "id": "log-4",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2524,
+  "retained": true,
+  "answer": "The failed order was **order = 2185**, and the error type was **OutOfMemoryError**.",
+  "correct": true
+ },
+ {
+  "id": "log-4",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2524,
+  "retained": true,
+  "answer": "The failed order was **order = 2185**, and the error type was **OutOfMemoryError**.",
+  "correct": true
+ },
+ {
+  "id": "log-4",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2515,
+  "retained": true,
+  "answer": "The failed order was **order = 2185**, and the error type was **OutOfMemoryError (Java heap space)**.",
+  "correct": true
+ },
+ {
+  "id": "log-4",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1042,
+  "retained": true,
+  "answer": "The failed order was **order = 2185**, and the error type was **OutOfMemoryError**.",
+  "correct": true
+ },
+ {
+  "id": "log-5",
+  "category": "log debugging",
+  "variant": "original",
+  "tokens": 3040,
+  "retained": true,
+  "answer": "The failed order was **9691** and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-5",
+  "category": "log debugging",
+  "variant": "lossless",
+  "tokens": 2518,
+  "retained": true,
+  "answer": "The failed order was **9691**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-5",
+  "category": "log debugging",
+  "variant": "standard",
+  "tokens": 2518,
+  "retained": true,
+  "answer": "The failed order was **9691**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-5",
+  "category": "log debugging",
+  "variant": "aggressive",
+  "tokens": 2509,
+  "retained": true,
+  "answer": "The failed order was **9691**, and the error type was **SSLHandshakeError**.",
+  "correct": true
+ },
+ {
+  "id": "log-5",
+  "category": "log debugging",
+  "variant": "focus",
+  "tokens": 1036,
+  "retained": true,
+  "answer": "- Failed order: **9691**  \n- Error type: **SSLHandshakeError**",
+  "correct": true
+ },
+ {
+  "id": "article-0",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 607,
+  "retained": true,
+  "answer": "The bridge opened in 1932.",
+  "correct": true
+ },
+ {
+  "id": "article-0",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 607,
+  "retained": true,
+  "answer": "The bridge opened in 1932.",
+  "correct": true
+ },
+ {
+  "id": "article-0",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 508,
+  "retained": true,
+  "answer": "The bridge opened in 1932.",
+  "correct": true
+ },
+ {
+  "id": "article-0",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 508,
+  "retained": true,
+  "answer": "The bridge opened in **1932**.",
+  "correct": true
+ },
+ {
+  "id": "article-0",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 78,
+  "retained": true,
+  "answer": "The bridge opened in **1932**.",
+  "correct": true
+ },
+ {
+  "id": "article-1",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 627,
+  "retained": true,
+  "answer": "The museum's collection holds **48,000 artifacts**.",
+  "correct": true
+ },
+ {
+  "id": "article-1",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 627,
+  "retained": true,
+  "answer": "The museum's collection holds **48,000 artifacts**.",
+  "correct": true
+ },
+ {
+  "id": "article-1",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 513,
+  "retained": true,
+  "answer": "The museum's collection holds **48,000 artifacts**.",
+  "correct": true
+ },
+ {
+  "id": "article-1",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 513,
+  "retained": true,
+  "answer": "The museum's collection holds **48,000 artifacts**.",
+  "correct": true
+ },
+ {
+  "id": "article-1",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 83,
+  "retained": true,
+  "answer": "The museum's collection holds **48,000 artifacts**.",
+  "correct": true
+ },
+ {
+  "id": "article-2",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 621,
+  "retained": true,
+  "answer": "The reservoir's capacity is 3.2 billion litres.",
+  "correct": true
+ },
+ {
+  "id": "article-2",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 621,
+  "retained": true,
+  "answer": "The reservoir's capacity is 3.2 billion litres.",
+  "correct": true
+ },
+ {
+  "id": "article-2",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 511,
+  "retained": true,
+  "answer": "The reservoir's capacity is 3.2 billion litres.",
+  "correct": true
+ },
+ {
+  "id": "article-2",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 511,
+  "retained": true,
+  "answer": "The reservoir's capacity is 3.2 billion litres.",
+  "correct": true
+ },
+ {
+  "id": "article-2",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 81,
+  "retained": true,
+  "answer": "The reservoir's capacity is **3.2 billion litres**.",
+  "correct": true
+ },
+ {
+  "id": "article-3",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 605,
+  "retained": true,
+  "answer": "Meera Kulkarni.",
+  "correct": true
+ },
+ {
+  "id": "article-3",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 605,
+  "retained": true,
+  "answer": "Meera Kulkarni.",
+  "correct": true
+ },
+ {
+  "id": "article-3",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 508,
+  "retained": true,
+  "answer": "Meera Kulkarni.",
+  "correct": true
+ },
+ {
+  "id": "article-3",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 508,
+  "retained": true,
+  "answer": "Meera Kulkarni.",
+  "correct": true
+ },
+ {
+  "id": "article-3",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 78,
+  "retained": true,
+  "answer": "The festival was founded by Meera Kulkarni.",
+  "correct": true
+ },
+ {
+  "id": "article-4",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 603,
+  "retained": true,
+  "answer": "The trail is 27 kilometres long.",
+  "correct": true
+ },
+ {
+  "id": "article-4",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 603,
+  "retained": true,
+  "answer": "The trail is 27 kilometres long.",
+  "correct": true
+ },
+ {
+  "id": "article-4",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 507,
+  "retained": true,
+  "answer": "The trail is 27 kilometres long.",
+  "correct": true
+ },
+ {
+  "id": "article-4",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 507,
+  "retained": true,
+  "answer": "The trail is 27 kilometres long.",
+  "correct": true
+ },
+ {
+  "id": "article-4",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 77,
+  "retained": true,
+  "answer": "The trail is 27 kilometres long.",
+  "correct": true
+ },
+ {
+  "id": "article-5",
+  "category": "web article",
+  "variant": "original",
+  "tokens": 609,
+  "retained": true,
+  "answer": "The bridge opened in 1932.",
+  "correct": true
+ },
+ {
+  "id": "article-5",
+  "category": "web article",
+  "variant": "lossless",
+  "tokens": 609,
+  "retained": true,
+  "answer": "The bridge opened in 1932.",
+  "correct": true
+ },
+ {
+  "id": "article-5",
+  "category": "web article",
+  "variant": "standard",
+  "tokens": 508,
+  "retained": true,
+  "answer": "The bridge opened in **1932**.",
+  "correct": true
+ },
+ {
+  "id": "article-5",
+  "category": "web article",
+  "variant": "aggressive",
+  "tokens": 508,
+  "retained": true,
+  "answer": "The bridge opened in **1932**.",
+  "correct": true
+ },
+ {
+  "id": "article-5",
+  "category": "web article",
+  "variant": "focus",
+  "tokens": 78,
+  "retained": true,
+  "answer": "The bridge opened in **1932**.",
+  "correct": true
+ },
+ {
+  "id": "docs-0",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 335,
+  "retained": true,
+  "answer": "Unused leave can carry over up to 10 days.",
+  "correct": true
+ },
+ {
+  "id": "docs-0",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 335,
+  "retained": true,
+  "answer": "Unused leave can carry over up to 10 days.",
+  "correct": true
+ },
+ {
+  "id": "docs-0",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 335,
+  "retained": true,
+  "answer": "Unused leave can carry over up to 10 days.",
+  "correct": true
+ },
+ {
+  "id": "docs-0",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 335,
+  "retained": true,
+  "answer": "Unused leave can carry over up to 10 days.",
+  "correct": true
+ },
+ {
+  "id": "docs-0",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 59,
+  "retained": true,
+  "answer": "Unused leave can carry over up to 10 days.",
+  "correct": true
+ },
+ {
+  "id": "docs-1",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 333,
+  "retained": true,
+  "answer": "The daily meal reimbursement limit is **$50 USD per day**.",
+  "correct": true
+ },
+ {
+  "id": "docs-1",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 333,
+  "retained": true,
+  "answer": "The daily meal reimbursement limit is 50 USD.",
+  "correct": true
+ },
+ {
+  "id": "docs-1",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 333,
+  "retained": true,
+  "answer": "The daily meal reimbursement limit is **$50 USD per day**.",
+  "correct": true
+ },
+ {
+  "id": "docs-1",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 333,
+  "retained": true,
+  "answer": "The daily meal reimbursement limit is **$50 USD per day**.",
+  "correct": true
+ },
+ {
+  "id": "docs-1",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 57,
+  "retained": true,
+  "answer": "The daily meal reimbursement limit is 50 USD.",
+  "correct": true
+ },
+ {
+  "id": "docs-2",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 328,
+  "retained": true,
+  "answer": "Remote work is allowed three days a week.",
+  "correct": true
+ },
+ {
+  "id": "docs-2",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 328,
+  "retained": true,
+  "answer": "Remote work is allowed three days a week.",
+  "correct": true
+ },
+ {
+  "id": "docs-2",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 328,
+  "retained": true,
+  "answer": "Remote work is allowed three days a week.",
+  "correct": true
+ },
+ {
+  "id": "docs-2",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 328,
+  "retained": true,
+  "answer": "Remote work is allowed three days a week.",
+  "correct": true
+ },
+ {
+  "id": "docs-2",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 52,
+  "retained": true,
+  "answer": "Remote work is allowed three days a week.",
+  "correct": true
+ },
+ {
+  "id": "docs-3",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 320,
+  "retained": true,
+  "answer": "Laptops are refreshed every **36 months**.",
+  "correct": true
+ },
+ {
+  "id": "docs-3",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 320,
+  "retained": true,
+  "answer": "Laptops are refreshed every **36 months**.",
+  "correct": true
+ },
+ {
+  "id": "docs-3",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 320,
+  "retained": true,
+  "answer": "Laptops are refreshed every **36 months**.",
+  "correct": true
+ },
+ {
+  "id": "docs-3",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 320,
+  "retained": true,
+  "answer": "Laptops are refreshed every **36 months**.",
+  "correct": true
+ },
+ {
+  "id": "docs-3",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 44,
+  "retained": true,
+  "answer": "Laptops are refreshed every 36 months.",
+  "correct": true
+ },
+ {
+  "id": "docs-4",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 329,
+  "retained": true,
+  "answer": "Parental leave for the primary caregiver is **26 weeks**.",
+  "correct": true
+ },
+ {
+  "id": "docs-4",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 329,
+  "retained": true,
+  "answer": "Parental leave for the primary caregiver is **26 weeks**.",
+  "correct": true
+ },
+ {
+  "id": "docs-4",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 329,
+  "retained": true,
+  "answer": "Parental leave for the primary caregiver is **26 weeks**.",
+  "correct": true
+ },
+ {
+  "id": "docs-4",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 329,
+  "retained": true,
+  "answer": "Parental leave for the primary caregiver is **26 weeks**.",
+  "correct": true
+ },
+ {
+  "id": "docs-4",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 53,
+  "retained": true,
+  "answer": "Parental leave for the primary caregiver is **26 weeks**.",
+  "correct": true
+ },
+ {
+  "id": "docs-5",
+  "category": "long document",
+  "variant": "original",
+  "tokens": 327,
+  "retained": true,
+  "answer": "The yearly learning budget is **1,200 USD**.",
+  "correct": true
+ },
+ {
+  "id": "docs-5",
+  "category": "long document",
+  "variant": "lossless",
+  "tokens": 327,
+  "retained": true,
+  "answer": "The yearly learning budget is 1,200 USD.",
+  "correct": true
+ },
+ {
+  "id": "docs-5",
+  "category": "long document",
+  "variant": "standard",
+  "tokens": 327,
+  "retained": true,
+  "answer": "The yearly learning budget is **$1,200 USD**.",
+  "correct": true
+ },
+ {
+  "id": "docs-5",
+  "category": "long document",
+  "variant": "aggressive",
+  "tokens": 327,
+  "retained": true,
+  "answer": "The yearly learning budget is 1,200 USD.",
+  "correct": true
+ },
+ {
+  "id": "docs-5",
+  "category": "long document",
+  "variant": "focus",
+  "tokens": 51,
+  "retained": true,
+  "answer": "The yearly learning budget is 1,200 USD per employee.",
+  "correct": true
+ },
+ {
+  "id": "code-0",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-0",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-0",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-0",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 47,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-0",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-1",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 64,
+  "retained": false,
+  "answer": "IndexError",
+  "correct": true
+ },
+ {
+  "id": "code-1",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 64,
+  "retained": false,
+  "answer": "IndexError",
+  "correct": true
+ },
+ {
+  "id": "code-1",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 64,
+  "retained": false,
+  "answer": "IndexError",
+  "correct": true
+ },
+ {
+  "id": "code-1",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 44,
+  "retained": false,
+  "answer": "IndexError",
+  "correct": true
+ },
+ {
+  "id": "code-1",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 64,
+  "retained": false,
+  "answer": "IndexError",
+  "correct": true
+ },
+ {
+  "id": "code-2",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 61,
+  "retained": false,
+  "answer": "KeyError",
+  "correct": true
+ },
+ {
+  "id": "code-2",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 61,
+  "retained": false,
+  "answer": "KeyError",
+  "correct": true
+ },
+ {
+  "id": "code-2",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 61,
+  "retained": false,
+  "answer": "KeyError",
+  "correct": true
+ },
+ {
+  "id": "code-2",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 41,
+  "retained": false,
+  "answer": "KeyError",
+  "correct": true
+ },
+ {
+  "id": "code-2",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 61,
+  "retained": false,
+  "answer": "KeyError",
+  "correct": true
+ },
+ {
+  "id": "code-3",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 55,
+  "retained": false,
+  "answer": "ValueError",
+  "correct": true
+ },
+ {
+  "id": "code-3",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 55,
+  "retained": false,
+  "answer": "ValueError",
+  "correct": true
+ },
+ {
+  "id": "code-3",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 55,
+  "retained": false,
+  "answer": "ValueError",
+  "correct": true
+ },
+ {
+  "id": "code-3",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 35,
+  "retained": false,
+  "answer": "ValueError",
+  "correct": true
+ },
+ {
+  "id": "code-3",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 55,
+  "retained": false,
+  "answer": "ValueError",
+  "correct": true
+ },
+ {
+  "id": "code-4",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 57,
+  "retained": false,
+  "answer": "TypeError",
+  "correct": true
+ },
+ {
+  "id": "code-4",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 57,
+  "retained": false,
+  "answer": "TypeError",
+  "correct": true
+ },
+ {
+  "id": "code-4",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 57,
+  "retained": false,
+  "answer": "TypeError",
+  "correct": true
+ },
+ {
+  "id": "code-4",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 37,
+  "retained": false,
+  "answer": "TypeError",
+  "correct": true
+ },
+ {
+  "id": "code-4",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 57,
+  "retained": false,
+  "answer": "TypeError",
+  "correct": true
+ },
+ {
+  "id": "code-5",
+  "category": "code question",
+  "variant": "original",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-5",
+  "category": "code question",
+  "variant": "lossless",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-5",
+  "category": "code question",
+  "variant": "standard",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-5",
+  "category": "code question",
+  "variant": "aggressive",
+  "tokens": 47,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "code-5",
+  "category": "code question",
+  "variant": "focus",
+  "tokens": 67,
+  "retained": false,
+  "answer": "ZeroDivisionError",
+  "correct": true
+ },
+ {
+  "id": "json-0",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-0",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-0",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 80,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-0",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 80,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-0",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 80,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-1",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-1",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-1",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-1",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-1",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-2",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-2",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-2",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-2",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-2",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-3",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-3",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-3",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-3",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-3",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-4",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1837,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-4",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1837,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-4",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 81,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-4",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 81,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-4",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 81,
+  "retained": true,
+  "answer": "enterprise",
+  "correct": true
+ },
+ {
+  "id": "json-5",
+  "category": "json payload",
+  "variant": "original",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-5",
+  "category": "json payload",
+  "variant": "lossless",
+  "tokens": 1836,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-5",
+  "category": "json payload",
+  "variant": "standard",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-5",
+  "category": "json payload",
+  "variant": "aggressive",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "json-5",
+  "category": "json payload",
+  "variant": "focus",
+  "tokens": 80,
+  "retained": true,
+  "answer": "starter",
+  "correct": true
+ },
+ {
+  "id": "instr-0",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-0",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-0",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-0",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 18,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-0",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-1",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 25,
+  "retained": false,
+  "answer": "51",
+  "correct": true
+ },
+ {
+  "id": "instr-1",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 25,
+  "retained": false,
+  "answer": "51",
+  "correct": true
+ },
+ {
+  "id": "instr-1",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 25,
+  "retained": false,
+  "answer": "51",
+  "correct": true
+ },
+ {
+  "id": "instr-1",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 17,
+  "retained": false,
+  "answer": "51",
+  "correct": true
+ },
+ {
+  "id": "instr-1",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 25,
+  "retained": false,
+  "answer": "51",
+  "correct": true
+ },
+ {
+  "id": "instr-2",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 23,
+  "retained": false,
+  "answer": "Au",
+  "correct": true
+ },
+ {
+  "id": "instr-2",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 23,
+  "retained": false,
+  "answer": "Au",
+  "correct": true
+ },
+ {
+  "id": "instr-2",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 23,
+  "retained": false,
+  "answer": "Au",
+  "correct": true
+ },
+ {
+  "id": "instr-2",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 13,
+  "retained": false,
+  "answer": "Au",
+  "correct": true
+ },
+ {
+  "id": "instr-2",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 23,
+  "retained": false,
+  "answer": "Au",
+  "correct": true
+ },
+ {
+  "id": "instr-3",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 27,
+  "retained": false,
+  "answer": "366",
+  "correct": true
+ },
+ {
+  "id": "instr-3",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 27,
+  "retained": false,
+  "answer": "366",
+  "correct": true
+ },
+ {
+  "id": "instr-3",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 27,
+  "retained": false,
+  "answer": "366",
+  "correct": true
+ },
+ {
+  "id": "instr-3",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 16,
+  "retained": false,
+  "answer": "366",
+  "correct": true
+ },
+ {
+  "id": "instr-3",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 27,
+  "retained": false,
+  "answer": "366",
+  "correct": true
+ },
+ {
+  "id": "instr-4",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 25,
+  "retained": false,
+  "answer": "2000",
+  "correct": true
+ },
+ {
+  "id": "instr-4",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 25,
+  "retained": false,
+  "answer": "2000",
+  "correct": true
+ },
+ {
+  "id": "instr-4",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 25,
+  "retained": false,
+  "answer": "2000",
+  "correct": true
+ },
+ {
+  "id": "instr-4",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 19,
+  "retained": false,
+  "answer": "2000",
+  "correct": true
+ },
+ {
+  "id": "instr-4",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 25,
+  "retained": false,
+  "answer": "2000",
+  "correct": true
+ },
+ {
+  "id": "instr-5",
+  "category": "wordy instruction",
+  "variant": "original",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-5",
+  "category": "wordy instruction",
+  "variant": "lossless",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-5",
+  "category": "wordy instruction",
+  "variant": "standard",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-5",
+  "category": "wordy instruction",
+  "variant": "aggressive",
+  "tokens": 18,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ },
+ {
+  "id": "instr-5",
+  "category": "wordy instruction",
+  "variant": "focus",
+  "tokens": 27,
+  "retained": false,
+  "answer": "PARIS",
+  "correct": true
+ }
+]
