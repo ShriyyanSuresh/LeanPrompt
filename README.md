@@ -66,13 +66,13 @@ In the browser end-to-end test, a 24-message, 23,064-token chat becomes a 2,332-
 
 ```bash
 npm install
-npm test               # 49 unit tests (cleanup, focus, handoff, on-device AI guards, site detection, stats, when to offer Trim)
+npm test               # 52 unit tests (cleanup, focus, handoff, on-device AI guards, site detection, stats, when to offer Trim)
 npm run bench          # token savings on sample pastes
 npm run build          # builds the unpacked extension into dist/
 npm run eval:offline   # evaluation without an API key
 npm run eval:handoff:offline   # long-chat handoff evaluation without an API key
 npx esbuild test/mock/pm-entry.js --bundle --format=iife --outfile=test/mock/pm.js
-python3 test/e2e.py    # 52 end-to-end checks in Chrome against a ProseMirror editor (≈2 min; includes a simulated site redesign)
+python3 test/e2e.py    # 53 end-to-end checks in Chrome against a ProseMirror editor (≈2 min; includes a simulated site redesign)
 npm run package        # builds and zips dist/ into release/leanprompt-<version>.zip for the Chrome Web Store
 ```
 
@@ -101,6 +101,6 @@ test/              unit tests, benchmark, end-to-end test with a ProseMirror moc
 
 ## Changelog
 
-**0.4.0** — Trim is only offered when it would save tokens (no button, and a short note on Alt+Shift+L, for already-lean prompts); Tokens saved in this chat on the badge; "this week" in the popup; site check that warns once when a site's layout change stops LeanPrompt from reading the page, with per-site status in the popup; Undo now takes the saving back off the counters (before, an undone paste still counted); fixes from testing on the live sites: ChatGPT's new CodeMirror code blocks are read line by line (they were flattened into one line), Gemini's code language label is used, pastes into editable code blocks are left alone, the Undo notice stays up for 20 s (and while hovered), per-chat savings carry over when a new chat gets its URL, and short chats say a new chat won't save tokens instead of showing a negative percentage; `npm run package` for Web Store uploads; `minimum_chrome_version` 120.
+**0.4.0** — Aggressive also drops opening pleasantries ("Hi!", "I hope you're doing well", "I'd appreciate it if you could…") and turns "could you help me understand" into "explain"; the Trim preview opens on a level that actually saves tokens; Focus finds a question typed on the line right under a paste (ChatGPT joins them without a blank line); a paste keeps its leading/trailing line break; Trim is only offered when it would save tokens (no button, and a short note on Alt+Shift+L, for already-lean prompts); Tokens saved in this chat on the badge; "this week" in the popup; site check that warns once when a site's layout change stops LeanPrompt from reading the page, with per-site status in the popup; Undo now takes the saving back off the counters (before, an undone paste still counted); fixes from testing on the live sites: ChatGPT's new CodeMirror code blocks are read line by line (they were flattened into one line), Gemini's code language label is used, pastes into editable code blocks are left alone, the Undo notice stays up for 20 s (and while hovered), per-chat savings carry over when a new chat gets its URL, and short chats say a new chat won't save tokens instead of showing a negative percentage; `npm run package` for Web Store uploads; `minimum_chrome_version` 120.
 
 **0.3.0** — Fact- and decision-aware handoff brief, pins, on-device summary option, handoff evaluation.
