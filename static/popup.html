@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LeanPrompt</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 320px; font: 13px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #111827; background: #fff; }
+  header { display: flex; align-items: center; gap: 10px; padding: 14px 16px; background: #111827; color: #f9fafb; }
+  header img { width: 28px; height: 28px; }
+  header h1 { margin: 0; font-size: 15px; }
+  header p { margin: 0; font-size: 11px; color: #9ca3af; }
+  .big { padding: 16px; text-align: center; border-bottom: 1px solid #e5e7eb; }
+  .big .n { font-size: 30px; font-weight: 700; color: #047857; font-variant-numeric: tabular-nums; }
+  .big .sub { color: #6b7280; font-size: 12px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #e5e7eb; }
+  .grid div { background: #f9fafb; border-radius: 8px; padding: 8px; text-align: center; }
+  .grid b { display: block; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .grid span { font-size: 11px; color: #6b7280; }
+  section { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; }
+  section h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6b7280; }
+  label.row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 6px 0; }
+  select, input[type=number] { font: inherit; padding: 3px 6px; border: 1px solid #d1d5db; border-radius: 6px; }
+  input[type=number] { width: 72px; }
+  .sites { list-style: none; margin: 0; padding: 0; }
+  .sites li { display: flex; justify-content: space-between; gap: 8px; margin: 4px 0; }
+  .sites .st { font-size: 12px; color: #6b7280; text-align: right; }
+  .sites .st.ok { color: #047857; }
+  .sites .st.bad { color: #b45309; }
+  .sitenote { margin: 6px 0 0; font-size: 11px; color: #6b7280; }
+  .big .sub b { color: #047857; font-weight: 600; }
+  footer { padding: 10px 16px; font-size: 11px; color: #6b7280; display: flex; justify-content: space-between; align-items: center; }
+  button { font: inherit; font-size: 11px; background: none; border: 0; color: #6b7280; text-decoration: underline; cursor: pointer; padding: 0; }
+  kbd { font: 11px ui-monospace, monospace; background: #f3f4f6; border: 1px solid #e5e7eb; border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<header><img src="icons/icon48.png" alt=""><div><h1>LeanPrompt</h1><p>Send fewer tokens. Keep what matters.</p></div></header>
+<div class="big"><div class="n" id="saved">0</div><div class="sub">tokens saved so far · <b id="week">0</b> this week</div></div>
+<div class="grid">
+  <div><b id="pastes">0</b><span>pastes cleaned</span></div>
+  <div><b id="opts">0</b><span>prompts trimmed</span></div>
+  <div style="grid-column: span 2"><b id="handoffs">0</b><span>long chats condensed</span></div>
+</div>
+<section>
+  <h2>Sites</h2>
+  <ul class="sites" id="sites"></ul>
+  <p class="sitenote" id="sitenote" hidden>A site changed its layout. Paste cleanup and Trim still work there. Reporting it on LeanPrompt's Chrome Web Store page (Support tab) gets it fixed sooner.</p>
+</section>
+<section>
+  <h2>Settings</h2>
+  <label class="row">Clean large pastes automatically <input type="checkbox" id="autoCleanPaste"></label>
+  <label class="row">Paste cleanup level
+    <select id="pasteLevel"><option value="lossless">Lossless</option><option value="standard">Standard</option></select>
+  </label>
+  <label class="row">Only pastes longer than (chars) <input type="number" id="minPasteChars" min="0" step="50"></label>
+  <label class="row">Show token counter <input type="checkbox" id="showBadge"></label>
+  <label class="row">Suggest a new chat after (tokens) <input type="number" id="chatWarnTokens" min="1000" step="1000"></label>
+  <label class="row">On-device AI (Gemini Nano) <input type="checkbox" id="smartRewrite"></label>
+  <p id="ai" style="margin:2px 0 0;color:#6b7280;font-size:11px"></p>
+  <p style="margin:8px 0 0;color:#6b7280;font-size:12px">Press <b>Trim</b> or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> in a chat box to preview a leaner prompt.</p>
+</section>
+<footer><span>100% local · nothing leaves your browser</span><button id="reset">Reset stats</button></footer>
+<script src="popup.js"></script>
+</body>
+</html>
