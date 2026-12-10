@@ -33,6 +33,11 @@ const TRACKING_PARAMS = /^(utm_[a-z]+|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|i
 
 // Filler phrases at the start of a sentence -> replacement (aggressive level only).
 const FILLER_RULES = [
+  // greetings and pleasantries that open a message
+  [/^\s*(?:hi|hello|hey)(?: there)?[!,.]+\s*(?=\S)/i, ""], // "Hi!", "Hello," (not "Hello world")
+  [/\bi hope (?:you(?:'re| are)|you're|this finds you) (?:doing )?(?:well|good|great)[.!]*\s*/gi, ""],
+  [/\b(?:could|can|would) you (?:please |kindly )?help me (?:to )?understand\b/gi, "explain"],
+  [/\bi(?:'d| would) (?:really |greatly |truly )?appreciate (?:it )?if you could (also )?(?=\w)/gi, (m, also) => (also ? "also " : "")],
   [/\b(?:could|can|would) you (?:please |kindly )?(?:help me )?(?=\w)/gi, ""],
   [/\bi was wondering if you could (?=\w)/gi, ""],
   [/\bi would (?:really )?like you to (?=\w)/gi, ""],
@@ -249,5 +254,5 @@ export function clean(input, level = "standard") {
 export function summarize(changes) {
   return Object.entries(changes)
     .sort((a, b) => b[1] - a[1])
-    .map(([k, v]) => `${v} ${k}`);
+    .map(([k, v]) => `${v} ${v === 1 ? k.replace(/\b(phrases|lines|blobs|characters|spaces|parameters)\b/, (w) => w.slice(0, -1)) : k}`);
 }

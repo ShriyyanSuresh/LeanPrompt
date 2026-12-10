@@ -134,6 +134,21 @@ export function splitQuestion(draft) {
     .map((i) => ({ i, p: parts[i].trim() }))
     .filter(({ p }) => p.length > 0 && p.length < 600 && !p.startsWith("```") && !/^#{1,6}\s/.test(p));
   cand.sort((a, b) => Number(/\?/.test(b.p)) - Number(/\?/.test(a.p)) || a.p.length - b.p.length);
+  // A question typed right under (or above) a paste often shares its paragraph: rich editors join
+  // them with a single line break. If no whole paragraph is a question, try the first/last line.
+  if (sep === "\n\n" && (!cand.length || !/\?/.test(cand[0].p))) {
+    const lines = text.split("\n");
+    for (const li of [lines.length - 1, 0]) {
+      const line = lines[li].trim();
+      if (line.length > 0 && line.length < 300 && /\?/.test(line) && !/^#{1,6}\s/.test(line) && !line.startsWith("```")) {
+        return {
+          question: line,
+          context: lines.filter((_, i) => i !== li).join("\n").trim(),
+          questionFirst: li === 0,
+        };
+      }
+    }
+  }
   if (!cand.length) return { question: "", context: text };
   const qi = cand[0].i;
   return {

@@ -7,7 +7,7 @@
 // Runs on chatgpt.com, claude.ai and gemini.google.com. Everything happens locally.
 import { clean, summarize } from "./cleaner.js";
 import { splitQuestion } from "./focus.js";
-import { applyLevel, trimWorth } from "./levels.js";
+import { applyLevel, trimWorth, isWorth } from "./levels.js";
 import { buildHandoff } from "./handoff.js";
 import { smartRewrite, summarizeChat, nanoStatus } from "./nano.js";
 import { siteFor, readConversation, pageKind, diagnose } from "./sites.js";
@@ -428,7 +428,10 @@ document.addEventListener(
     if (e.clipboardData.types.includes("Files")) return; // leave file/image pastes alone
 
     const level = settings.pasteLevel === "lossless" ? "lossless" : "standard"; // pastes are never reworded
-    const { text: cleaned, changes } = clean(original, level);
+    const res = clean(original, level);
+    const changes = res.changes;
+    // Keep a line break the paste starts or ends with, so it doesn't run into the text around it.
+    const cleaned = (/^\r?\n/.test(original) ? "\n" : "") + res.text + (/\r?\n$/.test(original) && !res.text.endsWith("\n") ? "\n" : "");
     const before = count(original);
     const after = count(cleaned);
     const saved = before - after;
@@ -508,9 +511,14 @@ async function openPreview() {
     return;
   }
   previewLevel = settings?.optimizeLevel || "aggressive";
-  // Long text where only Focus helps: open the preview on Focus.
-  if (previewLevel === "aggressive" && worth.level === "focus") previewLevel = "focus";
   if (previewLevel === "smart" && !nanoUsable(nano.rewriter)) previewLevel = "aggressive";
+  // Open on a level that actually saves something: the remembered level if it does, otherwise the best one.
+  if (previewLevel !== "smart") {
+    const draft = editorText(editor);
+    const before = count(draft);
+    const saved = before - count(applyLevel(draft, previewLevel, { keepRatio: settings.focusKeepRatio || 0.35 }).text);
+    if (!isWorth(before, saved)) previewLevel = worth.level;
+  }
   $(".fq").value = "";
   trimView.style.display = "flex";
   renderPreview();

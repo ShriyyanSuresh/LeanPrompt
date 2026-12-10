@@ -38,6 +38,11 @@ export function applyLevel(original, level, { focusQuestion = "", keepRatio = 0.
 // Focus is considered for longer drafts that contain a question.
 export const WORTH = { minSaved: 3, minPct: 10, bigSaved: 50, focusMinTokens: 400 };
 
+export function isWorth(before, saved) {
+  if (!before || saved <= 0) return false;
+  return saved >= WORTH.bigSaved || (saved >= WORTH.minSaved && (saved / before) * 100 >= WORTH.minPct);
+}
+
 export function trimWorth(text, count, { keepRatio = 0.35 } = {}) {
   const before = text && text.trim() ? count(text) : 0;
   if (!before) return { worth: false, saved: 0, pct: 0, level: null, before: 0 };
@@ -50,6 +55,6 @@ export function trimWorth(text, count, { keepRatio = 0.35 } = {}) {
     }
   }
   const pct = Math.round((best.saved / before) * 100);
-  const worth = best.saved >= WORTH.bigSaved || (best.saved >= WORTH.minSaved && pct >= WORTH.minPct);
+  const worth = isWorth(before, best.saved);
   return { worth, saved: Math.max(0, best.saved), pct: Math.max(0, pct), level: best.level, before };
 }
