@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><title>mock chat</title>
+<style>body{font-family:sans-serif;padding:40px} #thread{max-height:300px;overflow:auto;border:1px dashed #ddd;margin-bottom:180px;font-size:12px} #mount{border:1px solid #ccc;min-height:80px;padding:8px} .ProseMirror{outline:none;white-space:pre-wrap}</style>
+</head><body><h1>Mock chat</h1><div id="thread"></div><div id="mount"></div>
+<script>
+// Conversation pages (/c/...) get a long ChatGPT-style thread; "/" is a fresh chat.
+// "/c/broken-…" simulates a site redesign: messages use markup LeanPrompt doesn't know.
+const ROLE = location.pathname.includes('broken') ? 'data-turn-role' : 'data-message-author-role';
+if (location.pathname.startsWith('/c/')) {
+  const t = document.getElementById('thread');
+  const filler = 'We discussed connection pooling, retries with exponential backoff, idempotency keys and database indexes in depth. ';
+  for (let i = 0; i < 12; i++) {
+    const u = document.createElement('div'); u.setAttribute(ROLE, 'user');
+    u.innerText = i === 0 ? 'I am building a payments API with FastAPI and Postgres. Help me design it.' : 'Follow-up question number ' + i + ' about the payments API?';
+    const a = document.createElement('div'); a.setAttribute(ROLE, 'assistant');
+    const prose = document.createElement('div');
+    prose.innerText = '## Answer ' + i + '\n- point one for ' + i + '\n- point two\n' + filler.repeat(40) +
+      (i === 4 ? 'We decided to run the service on port 8432 because 8080 is taken by the gateway. ' : '') + filler.repeat(50);
+    a.append(prose);
+    // Rendered code blocks look like the real sites: <pre> with a language header, a copy button and <code>.
+    if (i === 6) { // Claude/Gemini style: <pre><code class="language-python">
+      const pre = document.createElement('pre');
+      const hdr = document.createElement('div'); hdr.textContent = 'python';
+      const btn = document.createElement('button'); btn.textContent = 'Copy code'; hdr.append(btn);
+      const code = document.createElement('code'); code.className = 'language-python';
+      code.textContent = 'def charge(key):\n    return db.get(key)\n';
+      pre.append(hdr, code); a.append(pre);
+    }
+    if (i === 10) { // ChatGPT style (Dec 2026): <div data-code-block> with a header and data-code-block-source
+      const block = document.createElement('div'); block.setAttribute('data-code-block', 'true');
+      const hdr = document.createElement('div'); hdr.setAttribute('data-markdown-copy', 'exclude');
+      const lbl = document.createElement('div'); lbl.textContent = 'Python';
+      const btn = document.createElement('button'); btn.setAttribute('aria-label', 'Copy code'); btn.textContent = 'Copy code';
+      hdr.append(lbl, btn);
+      const src = document.createElement('div'); src.setAttribute('data-code-block-source', 'true');
+      const code = document.createElement('code'); code.setAttribute('data-language', 'python');
+      const line1 = document.createElement('span'); line1.textContent = 'def charge(key, currency):';
+      const line2 = document.createElement('span'); line2.textContent = '    return db.get(key, currency)';
+      code.append(line1, document.createTextNode('\n'), line2);
+      src.append(code); block.append(hdr, src); a.append(block);
+    }
+    if (i === 8) { // ChatGPT style (Dec 2026): <div data-code-block> whose body is an editable CodeMirror view
+      const block = document.createElement('div'); block.setAttribute('data-code-block', 'true');
+      const hdr = document.createElement('div'); const lbl = document.createElement('div'); lbl.textContent = 'Python';
+      const run = document.createElement('button'); run.setAttribute('aria-label', 'Run code'); run.textContent = 'Run';
+      hdr.append(lbl, run);
+      const ed = document.createElement('div'); ed.className = 'cm-editor';
+      const content = document.createElement('div'); content.className = 'cm-content'; content.setAttribute('contenteditable', 'true');
+      content.setAttribute('data-language', 'python'); content.setAttribute('role', 'textbox');
+      for (const line of ['', 'import time', 'def backoff(attempt):', '    return 0.5 * 2 ** attempt', '']) {
+        const l = document.createElement('div'); l.className = 'cm-line'; l.textContent = line; content.append(l);
+      }
+      ed.append(content); block.append(hdr, ed); a.append(block);
+    }
+    if (i === 2) { // Gemini style: language in a label above <pre><code> with no language class
+      const wrap = document.createElement('div'); wrap.className = 'code-block';
+      const hdr = document.createElement('div'); const lbl = document.createElement('span'); lbl.textContent = 'Python';
+      const btn = document.createElement('button'); btn.setAttribute('aria-label', 'Copy code'); hdr.append(lbl, btn);
+      const pre = document.createElement('pre'); const code = document.createElement('code'); code.className = 'code-container formatted';
+      code.textContent = 'print("idempotency key")\n'; pre.append(code); wrap.append(hdr, pre); a.append(wrap);
+    }
+    t.append(u, a);
+  }
+}
+</script>
+<script src="/pm.js"></script></body></html>
