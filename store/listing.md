@@ -43,4 +43,4 @@ Works on chatgpt.com, claude.ai and gemini.google.com.
 
 **Data usage disclosure:** No user data is collected or transmitted. "Website content" is processed locally only.
 
-**Images:** small promo tile in `store/images/small-promo-tile-440x280.png`. Screenshots (1280×800) must be captured on the real sites — see `store/SUBMIT.md`.
+**Images:** small promo tile in `store/images/small-promo-tile-440x280.png`. Screenshots (1280×800): `store/images/LeanPrompt-screenshot-1-paste-cleanup.png`, `-2-trim.png`, `-3-focus.png` (captured on the live ChatGPT site).

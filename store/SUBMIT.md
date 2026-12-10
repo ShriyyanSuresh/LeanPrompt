@@ -10,7 +10,7 @@ Everything in this folder is ready except the items marked **you**.
   - open a long existing chat → chat meter turns amber past 20k → **New chat** → brief is pasted in the new chat
   - open the popup → the site shows **✓ working** (it can take ~20 seconds after opening a chat page)
   If a site shows **⚠**, update its selectors in `src/sites.js` before publishing.
-- [ ] **you** — Host the privacy policy at a public URL (the store asks for one). Easiest: push this repo to GitHub and link to `store/privacy-policy.md`, or enable GitHub Pages.
+- [x] Privacy policy is public at https://github.com/ShriyyanSuresh/LeanPrompt/blob/main/store/privacy-policy.md
 - [ ] `npm run package` → upload `release/leanprompt-0.4.0.zip`.
 
 ## 2. Developer account
@@ -22,12 +22,8 @@ Everything in this folder is ready except the items marked **you**.
 - Name, summary, description, category: copy from `listing.md`.
 - Store icon: `static/icons/icon128.png`.
 - Small promo tile (440×280): `images/small-promo-tile-440x280.png`.
-- [ ] **you** — Screenshots, 1280×800, at least 1 (up to 5). Capture on the real sites at 1280×800 (Chrome DevTools → device toolbar → Responsive 1280×800 → "Capture screenshot"). Use a throwaway conversation with nothing private in it:
-  1. Paste toast showing "trimmed your paste: X → Y tokens" (with Undo)
-  2. Trim preview at Aggressive (before/after panes)
-  3. Focus mode on a long pasted document with a question
-  4. "Continue in a new chat" dialog on a long conversation
-  5. The popup (total + this week + Sites list)
+- Screenshots (1280×800), taken on the live ChatGPT site: `images/LeanPrompt-screenshot-1-paste-cleanup.png`, `images/LeanPrompt-screenshot-2-trim.png`, `images/LeanPrompt-screenshot-3-focus.png`.
+- Optional, up to 2 more: the "Continue in a new chat" dialog on a long conversation, and the popup (total + this week + Sites list). Use a throwaway conversation with nothing private in it.
 
 ## 4. Privacy tab
 
@@ -35,7 +31,7 @@ Everything in this folder is ready except the items marked **you**.
 - Host permissions (the content script on chatgpt.com, chat.openai.com, claude.ai, gemini.google.com): justification is in `listing.md`.
 - Data usage: tick **Website content** (processed locally only), and certify that data is not sold, not used for unrelated purposes and not used for creditworthiness.
 - Remote code: **No** (everything is bundled in the zip).
-- Privacy policy URL: the URL from step 1.
+- Privacy policy URL: https://github.com/ShriyyanSuresh/LeanPrompt/blob/main/store/privacy-policy.md
 
 ## 5. After submitting
 
